@@ -1,0 +1,19 @@
+{"level":"info","ts":"2026-04-17T06:39:04.685Z","msg":"WAL replayed","term":0,"votedFor":"","entries":0,"commitIndex":0}
+{"level":"info","ts":"2026-04-17T06:39:04.686Z","msg":"loaded log from WAL","entries":0,"commitIndex":0}
+{"level":"info","ts":"2026-04-17T06:39:04.687Z","msg":"dialed peer","peer":"replica1:9001"}
+{"level":"info","ts":"2026-04-17T06:39:04.688Z","msg":"dialed peer","peer":"replica2:9001"}
+{"level":"info","ts":"2026-04-17T06:39:04.688Z","msg":"dialed peer","peer":"replica3:9001"}
+{"level":"info","ts":"2026-04-17T06:39:04.688Z","msg":"attempting catch-up sync","fromIndex":1}
+{"level":"info","ts":"2026-04-17T06:39:04.722Z","msg":"starting RAFT node","id":"replica4","peers":["replica1:9001","replica2:9001","replica3:9001"]}
+{"level":"info","ts":"2026-04-17T06:39:04.723Z","msg":"replica started","replicaId":"replica4","grpcPort":"9001","httpPort":"8081","dataDir":"/data"}
+{"level":"info","ts":"2026-04-17T06:39:04.722Z","msg":"gRPC server listening","port":"9001"}
+{"level":"info","ts":"2026-04-17T06:39:05.351Z","msg":"RequestVote received","candidateId":"replica3","term":1,"lastLogIndex":0,"lastLogTerm":0}
+{"level":"info","ts":"2026-04-17T06:39:05.351Z","msg":"becoming follower","term":1,"leaderID":""}
+{"level":"info","ts":"2026-04-17T06:39:05.352Z","msg":"vote granted","candidateId":"replica3","term":1}
+{"level":"info","ts":"2026-04-17T06:39:05.360Z","msg":"RequestVote received","candidateId":"replica1","term":1,"lastLogIndex":0,"lastLogTerm":0}
+{"level":"info","ts":"2026-04-17T06:39:05.457Z","msg":"RequestVote received","candidateId":"replica2","term":1,"lastLogIndex":0,"lastLogTerm":0}
+{"level":"info","ts":"2026-04-17T06:39:05.858Z","msg":"RequestVote received","candidateId":"replica3","term":2,"lastLogIndex":0,"lastLogTerm":0}
+{"level":"info","ts":"2026-04-17T06:39:05.859Z","msg":"becoming follower","term":2,"leaderID":""}
+{"level":"info","ts":"2026-04-17T06:39:05.860Z","msg":"vote granted","candidateId":"replica3","term":2}
+{"level":"info","ts":"2026-04-17T07:08:49.026Z","msg":"shutdown signal received, draining in-flight RPCs..."}
+{"level":"info","ts":"2026-04-17T07:08:49.033Z","msg":"replica shutdown complete"}
